@@ -13,4 +13,4 @@ This survey protocol definition is then used to build the forms for samples and 
 
 ***
 
-For more information about how the data is structured in this application, see the [Data Relationships](./rubyforgood/working_landscapes/wiki/Data-Relationships) page in this wiki.
+For more information about how the data is structured in this application, see the [Data Relationships](./Data-Relationships) page in this wiki.
